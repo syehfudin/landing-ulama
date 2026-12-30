@@ -51,7 +51,7 @@ curl -sS -o /dev/null -w "%{http_code}\n" -H "Host: unggulamanah.or.id" http://1
 - **Cache aset**: CSS/JS dikirim `max-age=3600` tanpa `immutable`, sehingga aman untuk deploy konten. Gambar/font memakai `immutable` 7 hari. Saat mengubah `style.css`, naikkan query `?v=` pada `<link>` di `index.html` dan `404.html` agar cache browser lama tidak terpakai.
 - **Header keamanan**: HSTS, CSP (`default-src 'self'`, tanpa `unsafe-inline`), X-Frame-Options, nosniff, Referrer-Policy. Karena itu **jangan** memakai `style="..."`, `<style>` inline, `<script>` inline, atau aset dari domain lain.
 - **Edge**: domain berada di belakang Cloudflare Tunnel; host ini tidak membuka :80/:443.
-- **Data non-publik**: `.env` tidak di-commit. Rekening/alamat/kontak resmi belum dicantumkan di situs — hanya kanal terverifikasi (Instagram, Facebook, sistem relawan).
+- **Data non-publik**: `.env` tidak di-commit. Sistem relawan/donasi (`relawan.unggulamanah.or.id`) bersifat **internal** — jangan ditautkan dari situs publik. Rekening/alamat/kontak resmi belum dicantumkan di situs; hanya kanal terverifikasi (Instagram, Facebook).
 
 ## Legalitas
 
