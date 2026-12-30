@@ -1,0 +1,5 @@
+Contact: https://wa.me/6281321705119
+Contact: https://www.instagram.com/unggulamanah/
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: id
+Canonical: https://unggulamanah.or.id/.well-known/security.txt
