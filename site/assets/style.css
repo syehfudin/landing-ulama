@@ -494,3 +494,79 @@ a:hover { color: var(--green-900); }
   .hero { background: none; color: #000; }
   .hero .lead { color: #000; }
 }
+
+/* ---------- CTA tambahan (WhatsApp CS & funnel) ---------- */
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--green-700);
+  color: var(--green-800);
+}
+.btn-outline:hover { background: var(--green-100); color: var(--green-900); }
+
+.panel-actions,
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: 0;
+}
+.page-actions { margin-top: 1.5rem; }
+
+.card-wa {
+  border-color: #cfe6d9;
+  background: linear-gradient(180deg, #f3fbf6 0%, #ffffff 62%);
+}
+.card-wa h3 { color: var(--green-700); }
+
+/* ---------- Footer links ---------- */
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: .88rem;
+}
+.footer-links a { color: rgba(255, 255, 255, .88); text-decoration: none; }
+.footer-links a:hover { color: #fff; text-decoration: underline; }
+
+/* ---------- Floating WhatsApp CS ---------- */
+
+.wa-fab {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .7rem 1rem;
+  border-radius: 999px;
+  background: #12844b;
+  color: #fff;
+  font-size: .92rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(6, 52, 42, .28);
+  transition: transform .12s ease, background-color .15s ease, box-shadow .15s ease;
+}
+.wa-fab:hover {
+  background: #0e6e3e;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(6, 52, 42, .32);
+}
+.wa-fab:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 2px; }
+.wa-fab svg { flex: 0 0 auto; }
+
+@media (max-width: 760px) {
+  .wa-fab-label { display: none; }
+  .wa-fab { padding: .8rem; border-radius: 50%; }
+}
+
+@media print {
+  .wa-fab { display: none !important; }
+}
