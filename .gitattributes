@@ -1,0 +1,10 @@
+# Normalisasi akhir baris: repo selalu LF (dideploy ke Linux)
+* text=auto eol=lf
+
+# Biner
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff binary
+*.woff2 binary

@@ -1,0 +1,13 @@
+# Environment lokal (jangan di-commit)
+.env
+
+# Backup / arsip
+*.bak
+*.bak-*
+*.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

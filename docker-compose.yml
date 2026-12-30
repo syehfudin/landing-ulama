@@ -1,0 +1,29 @@
+name: landing-unggulamanah
+
+services:
+  web:
+    image: local/nginx-unprivileged:1.29-hardened
+    container_name: landing-unggulamanah-web
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+    pids_limit: 128
+    tmpfs:
+      - /var/cache/nginx:rw,noexec,nosuid,size=32m
+      - /var/run:rw,noexec,nosuid,size=8m
+      - /tmp:rw,noexec,nosuid,size=8m
+    ports:
+      - "${HTTP_PORT:-8093}:8080"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - landing-net
+
+networks:
+  landing-net:
+    name: landing-unggulamanah-net
